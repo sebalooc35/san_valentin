@@ -59,10 +59,10 @@ const Index = () => {
               </motion.div>
 
               <h1 className="font-display text-4xl md:text-5xl font-bold text-gradient-romantic mb-3">
-                Tienes un mensaje
+                Bienvenida al buzon secreto de San Valentin
               </h1>
               <p className="font-body text-muted-foreground text-lg mb-10 italic">
-                Alguien especial tiene algo que decirte...
+                Escribe la contraseña para descubrir tu mensaje especial...
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -70,7 +70,7 @@ const Index = () => {
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="Escribe tu nombre..."
+                  placeholder="pista, es tu nombre... 😉"
                   maxLength={50}
                   className="w-full bg-card border border-border rounded-xl px-6 py-4 text-center text-xl font-body text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/60 focus:glow-rose transition-all duration-300"
                 />
@@ -82,7 +82,7 @@ const Index = () => {
                   className="w-full bg-primary text-primary-foreground font-display text-lg py-4 rounded-xl glow-rose hover:brightness-110 transition-all duration-300 disabled:opacity-30 disabled:cursor-not-allowed"
                   disabled={!name.trim()}
                 >
-                  Descubrir mensaje
+                  Probar
                 </motion.button>
               </form>
             </motion.div>
@@ -110,7 +110,7 @@ const Index = () => {
                 Lo siento, <span className="text-rose-soft">{name}</span>
               </h2>
               <p className="font-body text-muted-foreground text-xl mb-8">
-                Este mensaje no es para ti.
+                Esa no es la contraseña correcta.
               </p>
 
               <motion.button
@@ -157,7 +157,7 @@ const Index = () => {
                 className="space-y-4"
               >
                 <p className="font-body text-foreground text-xl leading-relaxed">
-                  Este San Valentín quiero pasarlo contigo.
+                  Eres la persona más maravillosa que he conocido, y no hay nadie mas con quien quiera compartir mi primer San Valentin.
                 </p>
                 <p className="font-body text-rose-soft text-2xl font-semibold italic">
                   ¿Te gustaría ser mi Valentín?
@@ -187,12 +187,12 @@ const Index = () => {
                   className="bg-secondary text-muted-foreground font-display text-lg px-8 py-4 rounded-xl border border-border cursor-pointer select-none"
                 >
                   {noEscapeCount === 0
-                    ? "No"
+                    ? "Uy"
                     : noEscapeCount < 3
-                      ? "¡No puedes!"
+                      ? "a ver prueba de nuevo"
                       : noEscapeCount < 6
-                        ? "¡Jaja, no!"
-                        : "¡Ríndete! 😏"}
+                        ? "hmm huele a obo"
+                        : "ya no manches Pauuuu"}
                 </motion.button>
               </motion.div>
             </motion.div>
@@ -230,7 +230,7 @@ const Index = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.6 }}
               >
-                Te amo, Paula 💗
+                Te quiero mucho, Pau 💗
               </motion.p>
             </motion.div>
           )}
