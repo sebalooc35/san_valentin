@@ -187,12 +187,12 @@ const Index = () => {
                   className="bg-secondary text-muted-foreground font-display text-lg px-8 py-4 rounded-xl border border-border cursor-pointer select-none"
                 >
                   {noEscapeCount === 0
-                    ? "Uy"
+                    ? "No"
                     : noEscapeCount < 3
-                      ? "a ver prueba de nuevo"
+                      ? "Ush"
                       : noEscapeCount < 6
-                        ? "hmm huele a obo"
-                        : "ya no manches Pauuuu"}
+                        ? "huele a obo"
+                        : "ya Pauuuu"}
                 </motion.button>
               </motion.div>
             </motion.div>
